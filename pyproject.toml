@@ -1,0 +1,21 @@
+[project]
+name = "developer-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ISHITA ROY", email = "royishita016@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28.1",
+    "ollama>=0.6.3",
+    "pydantic-settings>=2.15.0",
+]
+
+[project.scripts]
+developer-assistant = "developer_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
